@@ -1,4 +1,4 @@
-# FED2-CSSFrameworksCA-HenrikLeutscher
+# snazzy-tailwind
 
 <img width="1920" height="1080" alt="Snazzy" src="https://github.com/user-attachments/assets/dda1093a-b5c9-4eb4-9bd5-fa71ce06f033" />
 
